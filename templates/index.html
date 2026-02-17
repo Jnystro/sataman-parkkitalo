@@ -1,0 +1,296 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Sataman Parkkitalo") }}{% endblock %}
+{% block content %}
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <img
+    src="{{ url_for('static', filename='images/logo.png') }}"
+    class="hero-logo"
+    alt="{{ _('Sataman Parkkitalo logo') }}"
+  >
+
+  <div class="hero-inner">
+    <h1 class="hero-title">{{ _("Sataman Parkkitalo") }}</h1>
+
+    <div class="pill address-pill">📍 {{ _("Toinen Linja 3 · Turku") }}</div>
+
+    <nav class="hero-actions" aria-label="{{ _('Pikalinkit') }}">
+      <a class="btn primary" href="#hinnasto">{{ _("Hinnasto") }}</a>
+      <a class="btn" href="#sijainti">{{ _("Sijainti") }}</a>
+      <a class="btn" href="#maksu">{{ _("Maksuohjeet") }}</a>
+      <a class="btn" href="#faq">{{ _("UKK") }}</a>
+    </nav>
+
+    <p class="hero-sub">
+      {{ _("Saavu ja pysäköi huoletta – vaivatonta pysäköintiä aivan Turun sataman ytimessä.") }}
+    </p>
+  </div>
+</header>
+
+<!-- HINNASTO -->
+<section id="hinnasto" class="section">
+  <div class="container">
+    <h2>{{ _("Hinnasto") }}</h2>
+    <p class="meta">{{ _("Vuorokausi (26 h)") }}</p>
+
+    <div class="cards">
+      <!-- ULKOPARKKI -->
+      <article class="card">
+        <img
+          class="card-img"
+          src="{{ url_for('static', filename='images/outdoor1.jpg') }}"
+          alt="{{ _('Ulkoparkki') }}"
+        >
+        <div class="card-body">
+          <div class="card-top">
+            <h3>{{ _("Ulkoparkki") }}</h3>
+            <span class="badge">{{ _("25 paikkaa") }}</span>
+          </div>
+
+          <p class="price">15 €</p>
+          <p class="price-sub">{{ _("per vuorokausi (26 h)") }}</p>
+
+          <ul class="features">
+            <li>{{ _("Nopea saapua") }}</li>
+            <li>{{ _("Helppo parkkeerata") }}</li>
+            <li>{{ _("Sataman ytimessä") }}</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- PARKKIHALLI (FEATURED) -->
+      <article class="card featured">
+        <img
+          class="card-img"
+          src="{{ url_for('static', filename='images/garage1.jpg') }}"
+          alt="{{ _('Parkkihalli (sisällä)') }}"
+        >
+
+        <div class="recommend">{{ _("Suosittu juuri nyt") }}</div>
+
+        <div class="card-body">
+          <div class="card-top">
+            <h3>{{ _("Parkkihalli (sisällä)") }}</h3>
+            <span class="badge">{{ _("17 paikkaa") }}</span>
+          </div>
+
+          <p class="price">20 €</p>
+          <p class="price-sub">{{ _("per vuorokausi (26 h)") }}</p>
+
+          <ul class="features">
+            <li>{{ _("Auto suojaan") }}</li>
+            <li>{{ _("Mukava talvella") }}</li>
+            <li>{{ _("Sataman ytimessä") }}</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- KUVAT -->
+<section id="kuvat" class="section">
+  <div class="container">
+    <h2>{{ _("Kuvat") }}</h2>
+    <p class="meta">{{ _("Sisältä ja ulkoa") }}</p>
+
+    <div class="cards">
+      <article class="card">
+        <img
+          class="card-img"
+          src="{{ url_for('static', filename='images/garage2.jpg') }}"
+          alt="{{ _('Parkkihalli sisältä') }}"
+        >
+        <div class="card-body">
+          <h3>{{ _("Parkkihalli") }}</h3>
+<p class="meta">
+  {{ _("Sisätilat") }} · {{ _("Maksimi ajokorkeus 2.7 m") }}
+</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img
+          class="card-img"
+          src="{{ url_for('static', filename='images/outdoor2.jpg') }}"
+          alt="{{ _('Ulkoparkki ulkoa') }}"
+        >
+        <div class="card-body">
+          <h3>{{ _("Ulkoparkki") }}</h3>
+          <p class="meta">{{ _("Ulkopaikat") }}</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MAKSU -->
+<section id="maksu" class="section">
+  <div class="container">
+    <h2>{{ _("Maksu") }}</h2>
+    <p class="meta">
+      {{ _("MobilePay") }} • {{ _("Myymälänumero") }}: <strong>18379</strong>
+    </p>
+
+    <div class="panel">
+      <h3>{{ _("MobilePay-ohjeet") }}</h3>
+      <ol class="steps">
+        <li>{{ _("Valitse mieleisesi parkkiruutu.") }}</li>
+        <li>{{ _("Avaa MobilePay (lataa sovellus tarvittaessa App Storesta / Google Playsta).") }}</li>
+        <li>{{ _("Hae myymälä numerolla 18379 ja syötä parkkimaksu.") }}</li>
+        <li>{{ _("Kirjoita kommenttikenttään ajoneuvosi rekisteritunnus.") }}</li>
+        <li>{{ _("Maksa.") }}</li>
+      </ol>
+      <p class="note">
+        {{ _("Virheellisestä pysäköinnistä tai maksun laiminlyönnistä voi seurata valvontamaksu (60 €).") }}
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section">
+  <div class="container">
+
+    <details class="faq-group" id="faqGroup">
+      <summary class="faq-group-title">
+        <span class="faq-group-title-text">{{ _("Usein kysytyt kysymykset") }}</span>
+
+        <!-- Toggle pill: näyttää vain seuraavan toiminnon -->
+        <span class="faq-toggle-pill" aria-hidden="true">
+          <span class="faq-toggle-text-closed">{{ _("Avaa") }}</span>
+          <span class="faq-toggle-text-open">{{ _("Sulje") }}</span>
+          <span class="faq-toggle-icon">+</span>
+        </span>
+      </summary>
+
+      <p class="meta faq-group-meta">
+        {{ _("Nopeat vastaukset maksamiseen ja pysäköintiin.") }}
+      </p>
+
+      <div class="faq-tools">
+        <button type="button" class="btn faq-toggle-all" data-open="0">
+          {{ _("Avaa kaikki") }}
+        </button>
+      </div>
+
+      <div class="faq">
+        <details class="faq-item">
+          <summary>{{ _("Miten toimia jos ei ole MobilePayta?") }}</summary>
+          <div class="faq-body">
+            <p>{{ _("Lataa MobilePay App Storesta tai Google Playsta.") }}</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>{{ _("Maksu ei onnistu MobilePaylla — mitä teen?") }}</summary>
+          <div class="faq-body">
+            <p>{{ _("Jos maksu ei onnistu MobilePaylla, ota yhteyttä sähköpostitse niin saat maksuohjeet.") }}</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>{{ _("Maksoin kaksi kertaa — mitä teen?") }}</summary>
+          <div class="faq-body">
+            <p>{{ _("Ota yhteyttä sähköpostitse.") }}</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>{{ _("Unohdin ilmoittaa rekisteritunnukseni maksun yhteydessä — mitä teen?") }}</summary>
+          <div class="faq-body">
+            <p>{{ _("Ota yhteyttä sähköpostitse ja laita viestiin rekisteritunnus.") }}</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>{{ _("Mihin laitan rekisteritunnukseni maksun yhteydessä?") }}</summary>
+          <div class="faq-body">
+            <p>{{ _("Rekisteritunnus kirjoitetaan viesti/kommenttikenttään maksun yhteydessä.") }}</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>{{ _("Onko mahdollista maksaa enemmän kuin yksi vuorokausi parkkiaikaa?") }}</summary>
+          <div class="faq-body">
+            <p>{{ _("Kyllä! Voit maksaa tarvittavan pysäköintiajan, vaikka se ylittäisi yhden vuorokauden (26 h / alkava vuorokausi).") }}</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>{{ _("Paljonko maksan jos olen 1,5 vuorokautta parkissa?") }}</summary>
+          <div class="faq-body">
+            <p>{{ _("Jos pysäköintiaika ylittää yhden vuorokauden (26 h), maksat myös seuraavasta alkavasta vuorokaudesta.") }}</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>{{ _("Mitä tarkoittaa (26 h) vuorokausi pysäköintiaikaa?") }}</summary>
+          <div class="faq-body">
+            <p>{{ _("Normaaliin vuorokauteen (24 h) on lisätty joustoa (2 h), esimerkiksi laivan myöhästymisen varalta.") }}</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>{{ _("Voinko maksaa myös toisen auton pysäköintimaksun?") }}</summary>
+          <div class="faq-body">
+            <p>{{ _("Kyllä! Voit maksaa myös toisen auton. Ilmoita maksun viestikentässä molempien autojen rekisteritunnukset.") }}</p>
+          </div>
+        </details>
+
+        <div class="faq-support">
+          <h3 class="faq-support-title">{{ _("Ongelmatilanteet ja yhteydenotto") }}</h3>
+          <p class="meta faq-support-meta">
+            {{ _("Jos jokin jäi epäselväksi tai tarvitset apua, ota yhteyttä sähköpostilla:") }}
+            <a class="faq-support-mail" href="mailto:satamanparkkitalo@gmail.com">satamanparkkitalo@gmail.com</a>
+          </p>
+
+          <a
+            class="btn primary faq-support-btn"
+            href="mailto:satamanparkkitalo@gmail.com?subject=Sataman%20Parkkitalo%20-%20Tuki"
+          >
+            {{ _("Contact support") }}
+          </a>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<!-- SIJAINTI -->
+<section id="sijainti" class="section">
+  <div class="container">
+    <h2>{{ _("Sijainti") }}</h2>
+    <p class="meta">{{ _("Toinen Linja 3") }}</p>
+
+    <div class="panel">
+      <div class="panel-head">
+        <div>
+          <h3>{{ _("Ajo-ohjeet") }}</h3>
+          <p class="meta">{{ _("Avaa reitti omasta sijainnistasi Google Mapsissa.") }}</p>
+        </div>
+
+        <a
+          class="btn primary"
+          target="_blank"
+          href="https://www.google.com/maps/dir/?api=1&destination=Toinen%20Linja%203%2C%2020100%20Turku"
+        >
+          {{ _("Avaa reitti Google Mapsissa") }}
+        </a>
+      </div>
+
+      <div class="map-wrap">
+        <iframe
+          class="map"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Toinen%20Linja%203%2C%2020100%20Turku&output=embed"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

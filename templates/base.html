@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="{{ request.args.get('lang','fi') }}">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>{% block title %}{{ _("Sataman Parkkitalo") }}{% endblock %}</title>
+
+  <!-- SEO: Description -->
+  <meta name="description" content="{% block meta_description %}{{ _('Turun sataman lähellä sijaitseva pysäköinti. Maksa MobilePaylla, selkeät ohjeet, hinnasto ja sijainti.') }}{% endblock %}">
+
+  <!-- SEO: Robots -->
+  <meta name="robots" content="index,follow">
+
+  <!-- SEO: Canonical (vaihda domain myöhemmin oikeaksi) -->
+  {% set _lang = request.args.get('lang','fi') %}
+  <link rel="canonical" href="https://www.satamanparkkitalo.com{{ request.path }}{% if _lang %}?lang={{ _lang }}{% endif %}">
+
+  <!-- Optional: favicon (lisää static/images/favicon.ico jos haluat) -->
+  <link rel="icon" href="{{ url_for('static', filename='images/favicon.ico') }}">
+
+  <!-- Open Graph (social sharing) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ _('Sataman Parkkitalo') }}">
+  <meta property="og:title" content="{% block og_title %}{{ _('Sataman Parkkitalo') }}{% endblock %}">
+  <meta property="og:description" content="{% block og_description %}{{ _('Vaivatonta pysäköintiä Turun sataman ytimessä. Hinnasto, ohjeet ja usein kysytyt kysymykset.') }}{% endblock %}">
+  <meta property="og:url" content="https://www.satamanparkkitalo.com{{ request.path }}{% if _lang %}?lang={{ _lang }}{% endif %}">
+  <meta property="og:image" content="https://www.satamanparkkitalo.com/static/images/hero.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{% block twitter_title %}{{ _('Sataman Parkkitalo') }}{% endblock %}">
+  <meta name="twitter:description" content="{% block twitter_description %}{{ _('Vaivatonta pysäköintiä Turun sataman ytimessä.') }}{% endblock %}">
+  <meta name="twitter:image" content="https://www.satamanparkkitalo.com/static/images/hero.jpg">
+
+  <!-- Schema.org (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ParkingFacility",
+    "name": "Sataman Parkkitalo",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Toinen Linja 3",
+      "addressLocality": "Turku",
+      "addressCountry": "FI"
+    },
+    "url": "https://www.satamanparkkitalo.com",
+    "areaServed": {
+      "@type": "City",
+      "name": "Turku"
+    }
+  }
+  </script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+<body>
+
+  <!-- Language switch -->
+  <div class="lang-switch">
+    <a class="lang-btn {% if request.args.get('lang','fi') == 'fi' %}active{% endif %}"
+       href="{{ url_for('index', lang='fi') }}">FI</a>
+
+    <a class="lang-btn {% if request.args.get('lang','fi') == 'en' %}active{% endif %}"
+       href="{{ url_for('index', lang='en') }}">EN</a>
+  </div>
+
+  <div class="site-frame">
+    <div class="site-inner">
+      {% block content %}{% endblock %}
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>

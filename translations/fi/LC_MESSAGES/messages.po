@@ -1,0 +1,348 @@
+# Finnish translations for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-02-17 16:21+0200\n"
+"PO-Revision-Date: 2026-01-26 20:27+0200\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: fi\n"
+"Language-Team: fi <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: templates/base.html:7 templates/base.html:24 templates/base.html:25
+#: templates/base.html:32 templates/index.html:2 templates/index.html:14
+msgid "Sataman Parkkitalo"
+msgstr "Sataman Parkkitalo"
+
+#: templates/base.html:10
+msgid ""
+"Turun sataman lähellä sijaitseva pysäköinti. Maksa MobilePaylla, selkeät "
+"ohjeet, hinnasto ja sijainti."
+msgstr ""
+
+#: templates/base.html:26
+msgid ""
+"Vaivatonta pysäköintiä Turun sataman ytimessä. Hinnasto, ohjeet ja usein "
+"kysytyt kysymykset."
+msgstr ""
+
+#: templates/base.html:33
+#, fuzzy
+msgid "Vaivatonta pysäköintiä Turun sataman ytimessä."
+msgstr ""
+"Saavu ja pysäköi huoletta – vaivatonta pysäköintiä aivan Turun sataman "
+"ytimessä."
+
+#: templates/index.html:10
+msgid "Sataman Parkkitalo logo"
+msgstr "Sataman Parkkitalo logo"
+
+#: templates/index.html:16
+msgid "Toinen Linja 3 · Turku"
+msgstr "Toinen Linja 3 · Turku"
+
+#: templates/index.html:18
+msgid "Pikalinkit"
+msgstr "Pikalinkit"
+
+#: templates/index.html:19 templates/index.html:34
+msgid "Hinnasto"
+msgstr "Hinnasto"
+
+#: templates/index.html:20 templates/index.html:265
+msgid "Sijainti"
+msgstr "Sijainti"
+
+#: templates/index.html:21
+msgid "Maksuohjeet"
+msgstr "Maksuohjeet"
+
+#: templates/index.html:22
+msgid "UKK"
+msgstr "UKK"
+
+#: templates/index.html:26
+msgid ""
+"Saavu ja pysäköi huoletta – vaivatonta pysäköintiä aivan Turun sataman "
+"ytimessä."
+msgstr ""
+"Saavu ja pysäköi huoletta – vaivatonta pysäköintiä aivan Turun sataman "
+"ytimessä."
+
+#: templates/index.html:35
+msgid "Vuorokausi (26 h)"
+msgstr "Vuorokausi (26 h)"
+
+#: templates/index.html:43 templates/index.html:47 templates/index.html:120
+msgid "Ulkoparkki"
+msgstr "Ulkoparkki"
+
+#: templates/index.html:48
+msgid "25 paikkaa"
+msgstr "25 paikkaa"
+
+#: templates/index.html:52 templates/index.html:79
+msgid "per vuorokausi (26 h)"
+msgstr "per vuorokausi (26 h)"
+
+#: templates/index.html:55
+msgid "Nopea saapua"
+msgstr "Nopea saapua"
+
+#: templates/index.html:56
+msgid "Helppo parkkeerata"
+msgstr "Helppo parkkeerata"
+
+#: templates/index.html:57 templates/index.html:84
+msgid "Sataman ytimessä"
+msgstr "Sataman ytimessä"
+
+#: templates/index.html:67 templates/index.html:74
+msgid "Parkkihalli (sisällä)"
+msgstr "Parkkihalli (sisällä)"
+
+#: templates/index.html:70
+msgid "Suosittu juuri nyt"
+msgstr "Suosittu juuri nyt"
+
+#: templates/index.html:75
+msgid "17 paikkaa"
+msgstr "17 paikkaa"
+
+#: templates/index.html:82
+msgid "Auto suojaan"
+msgstr "Auto suojaan"
+
+#: templates/index.html:83
+msgid "Mukava talvella"
+msgstr "Mukava talvella"
+
+#: templates/index.html:95
+msgid "Kuvat"
+msgstr "Kuvat"
+
+#: templates/index.html:96
+msgid "Sisältä ja ulkoa"
+msgstr "Sisältä ja ulkoa"
+
+#: templates/index.html:103
+msgid "Parkkihalli sisältä"
+msgstr "Parkkihalli sisältä"
+
+#: templates/index.html:106
+msgid "Parkkihalli"
+msgstr "Parkkihalli"
+
+#: templates/index.html:108
+msgid "Sisätilat"
+msgstr "Sisätilat"
+
+#: templates/index.html:108
+msgid "Maksimi ajokorkeus 2.7 m"
+msgstr "Maksimi ajokorkeus 2.7 m"
+
+#: templates/index.html:117
+msgid "Ulkoparkki ulkoa"
+msgstr "Ulkoparkki ulkoa"
+
+#: templates/index.html:121
+msgid "Ulkopaikat"
+msgstr "Ulkopaikat"
+
+#: templates/index.html:131
+msgid "Maksu"
+msgstr "Maksu"
+
+#: templates/index.html:133
+msgid "MobilePay"
+msgstr "MobilePay"
+
+#: templates/index.html:133
+msgid "Myymälänumero"
+msgstr "Myymälänumero"
+
+#: templates/index.html:137
+msgid "MobilePay-ohjeet"
+msgstr "MobilePay-ohjeet"
+
+#: templates/index.html:139
+msgid "Valitse mieleisesi parkkiruutu."
+msgstr "Valitse mieleisesi parkkiruutu."
+
+#: templates/index.html:140
+msgid ""
+"Avaa MobilePay (lataa sovellus tarvittaessa App Storesta / Google "
+"Playsta)."
+msgstr ""
+"Avaa MobilePay (lataa sovellus tarvittaessa App Storesta / Google "
+"Playsta)."
+
+#: templates/index.html:141
+msgid "Hae myymälä numerolla 18379 ja syötä parkkimaksu."
+msgstr "Hae myymälä numerolla 18379 ja syötä parkkimaksu."
+
+#: templates/index.html:142
+msgid "Kirjoita kommenttikenttään ajoneuvosi rekisteritunnus."
+msgstr "Kirjoita kommenttikenttään ajoneuvosi rekisteritunnus."
+
+#: templates/index.html:143
+msgid "Maksa."
+msgstr "Maksa."
+
+#: templates/index.html:146
+msgid ""
+"Virheellisestä pysäköinnistä tai maksun laiminlyönnistä voi seurata "
+"valvontamaksu (60 €)."
+msgstr ""
+"Virheellisestä pysäköinnistä tai maksun laiminlyönnistä voi seurata "
+"valvontamaksu (60 €)."
+
+#: templates/index.html:158
+msgid "Usein kysytyt kysymykset"
+msgstr "Usein kysytyt kysymykset"
+
+#: templates/index.html:162
+msgid "Avaa"
+msgstr "Avaa"
+
+#: templates/index.html:163
+msgid "Sulje"
+msgstr "Sulje"
+
+#: templates/index.html:169
+msgid "Nopeat vastaukset maksamiseen ja pysäköintiin."
+msgstr "Nopeat vastaukset maksamiseen ja pysäköintiin."
+
+#: templates/index.html:174
+msgid "Avaa kaikki"
+msgstr "Avaa kaikki"
+
+#: templates/index.html:180
+msgid "Miten toimia jos ei ole MobilePayta?"
+msgstr "Miten toimia jos ei ole MobilePayta?"
+
+#: templates/index.html:182
+msgid "Lataa MobilePay App Storesta tai Google Playsta."
+msgstr "Lataa MobilePay App Storesta tai Google Playsta."
+
+#: templates/index.html:187
+msgid "Maksu ei onnistu MobilePaylla — mitä teen?"
+msgstr "Maksu ei onnistu MobilePaylla — mitä teen?"
+
+#: templates/index.html:189
+msgid ""
+"Jos maksu ei onnistu MobilePaylla, ota yhteyttä sähköpostitse niin saat "
+"maksuohjeet."
+msgstr ""
+"Jos maksu ei onnistu MobilePaylla, ota yhteyttä sähköpostitse niin saat "
+"maksuohjeet."
+
+#: templates/index.html:194
+msgid "Maksoin kaksi kertaa — mitä teen?"
+msgstr "Maksoin kaksi kertaa — mitä teen?"
+
+#: templates/index.html:196
+msgid "Ota yhteyttä sähköpostitse."
+msgstr "Ota yhteyttä sähköpostitse."
+
+#: templates/index.html:201
+msgid "Unohdin ilmoittaa rekisteritunnukseni maksun yhteydessä — mitä teen?"
+msgstr "Unohdin ilmoittaa rekisteritunnukseni maksun yhteydessä — mitä teen?"
+
+#: templates/index.html:203
+msgid "Ota yhteyttä sähköpostitse ja laita viestiin rekisteritunnus."
+msgstr "Ota yhteyttä sähköpostitse ja laita viestiin rekisteritunnus."
+
+#: templates/index.html:208
+msgid "Mihin laitan rekisteritunnukseni maksun yhteydessä?"
+msgstr "Mihin laitan rekisteritunnukseni maksun yhteydessä?"
+
+#: templates/index.html:210
+msgid "Rekisteritunnus kirjoitetaan viesti/kommenttikenttään maksun yhteydessä."
+msgstr "Rekisteritunnus kirjoitetaan viesti/kommenttikenttään maksun yhteydessä."
+
+#: templates/index.html:215
+msgid "Onko mahdollista maksaa enemmän kuin yksi vuorokausi parkkiaikaa?"
+msgstr "Onko mahdollista maksaa enemmän kuin yksi vuorokausi parkkiaikaa?"
+
+#: templates/index.html:217
+msgid ""
+"Kyllä! Voit maksaa tarvittavan pysäköintiajan, vaikka se ylittäisi yhden "
+"vuorokauden (26 h / alkava vuorokausi)."
+msgstr ""
+"Kyllä! Voit maksaa tarvittavan pysäköintiajan, vaikka se ylittäisi yhden "
+"vuorokauden (26 h / alkava vuorokausi)."
+
+#: templates/index.html:222
+msgid "Paljonko maksan jos olen 1,5 vuorokautta parkissa?"
+msgstr "Paljonko maksan jos olen 1,5 vuorokautta parkissa?"
+
+#: templates/index.html:224
+msgid ""
+"Jos pysäköintiaika ylittää yhden vuorokauden (26 h), maksat myös "
+"seuraavasta alkavasta vuorokaudesta."
+msgstr ""
+"Jos pysäköintiaika ylittää yhden vuorokauden (26 h), maksat myös "
+"seuraavasta alkavasta vuorokaudesta."
+
+#: templates/index.html:229
+msgid "Mitä tarkoittaa (26 h) vuorokausi pysäköintiaikaa?"
+msgstr "Mitä tarkoittaa (26 h) vuorokausi pysäköintiaikaa?"
+
+#: templates/index.html:231
+msgid ""
+"Normaaliin vuorokauteen (24 h) on lisätty joustoa (2 h), esimerkiksi "
+"laivan myöhästymisen varalta."
+msgstr ""
+"Normaaliin vuorokauteen (24 h) on lisätty joustoa (2 h), esimerkiksi "
+"laivan myöhästymisen varalta."
+
+#: templates/index.html:236
+msgid "Voinko maksaa myös toisen auton pysäköintimaksun?"
+msgstr "Voinko maksaa myös toisen auton pysäköintimaksun?"
+
+#: templates/index.html:238
+msgid ""
+"Kyllä! Voit maksaa myös toisen auton. Ilmoita maksun viestikentässä "
+"molempien autojen rekisteritunnukset."
+msgstr ""
+"Kyllä! Voit maksaa myös toisen auton. Ilmoita maksun viestikentässä "
+"molempien autojen rekisteritunnukset."
+
+#: templates/index.html:243
+msgid "Ongelmatilanteet ja yhteydenotto"
+msgstr "Ongelmatilanteet ja yhteydenotto"
+
+#: templates/index.html:245
+msgid "Jos jokin jäi epäselväksi tai tarvitset apua, ota yhteyttä sähköpostilla:"
+msgstr "Jos jokin jäi epäselväksi tai tarvitset apua, ota yhteyttä sähköpostilla:"
+
+#: templates/index.html:253
+msgid "Contact support"
+msgstr "Ota yhteyttä tukeen"
+
+#: templates/index.html:266
+msgid "Toinen Linja 3"
+msgstr "Toinen Linja 3"
+
+#: templates/index.html:271
+msgid "Ajo-ohjeet"
+msgstr "Ajo-ohjeet"
+
+#: templates/index.html:272
+msgid "Avaa reitti omasta sijainnistasi Google Mapsissa."
+msgstr "Avaa reitti omasta sijainnistasi Google Mapsissa."
+
+#: templates/index.html:280
+msgid "Avaa reitti Google Mapsissa"
+msgstr "Avaa reitti Google Mapsissa"
+
